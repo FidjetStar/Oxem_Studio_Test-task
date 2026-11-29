@@ -1,6 +1,6 @@
 # Симулятор деревенской жизни на ООП (Тестовое задание Oxem Studio)
 
-## Реализация тестового задания на позицию Бэкенд-разработчик (PHP) от Oxem Studio.
+Реализация тестового задания на позицию Бэкенд-разработчик (PHP) от Oxem Studio.
 
 - **Исходной задание:** https://github.com/Hexlet/ru-test-assignments/blob/main/backend/oxem-studio/README.md
 
